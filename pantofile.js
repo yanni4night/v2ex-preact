@@ -33,8 +33,8 @@ module.exports = panto => {
             }
         },
         aliases: {
-            "react": "preact-compat",
-            "react-dom": "preact-compat"
+            "react": "react-lite",
+            "react-dom": "react-lite"
         }
     }).write();
 
